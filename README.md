@@ -1,7 +1,7 @@
 ## Hi there 👋
+my name is Anna and am new here.
 
-<!--
-**bl44ckc4t/bl44ckc4t** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**bl44ckc4t** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
@@ -13,4 +13,4 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+
